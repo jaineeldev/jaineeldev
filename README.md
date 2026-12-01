@@ -1,4 +1,3 @@
-
 <div align="center">
   <img src="./assets/victini.gif" width="125" alt="Victini" />
 
@@ -40,12 +39,12 @@ I like building things that are genuinely useful, feel good to use, or simply ma
       <br/><br/>
       <a href="https://jaineel.dev/blimo">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/desktopbuddy-demo-dark.gif" />
-          <img src="./assets/desktopbuddy-demo-light.gif" width="100%" alt="Blimo desktop companion demo" />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/blimo-demo-dark.gif" />
+          <img src="./assets/blimo-demo-light.gif" width="100%" alt="A tour of Blimo: faces grown from names, belly rubs, carrying it around, twenty-one moods, peeking from an edge, bopping to music, popcorn for videos, PC stats on hover, and the panel with share codes" />
         </picture>
       </a>
       <br/><br/>
-      Give it a name and it grows a face of its own. It has 21 moods, watches movies with you, bops along to music and gets sleepy when you leave it alone.
+      Give it a name and it grows a face of its own. It has 21 moods, watches movies with you, bops along to music and gets sleepy when you leave it alone. You can even send yours to a friend as a code.
       <br/><br/>
       <sub>Electron · React · TypeScript</sub>
       <br/><br/>
