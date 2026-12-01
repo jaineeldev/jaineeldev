@@ -5,7 +5,7 @@
 
   <p>
     Self-taught developer from Brisbane, Australia.<br/>
-    Interested in software engineering, cybersecurity and the things in between.
+    TypeScript by day, C by night.
   </p>
 
   <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,electron,python,c,postgres&perline=8" height="34" alt="TypeScript, React, Next.js, Tailwind, Electron, Python, C and PostgreSQL" />
@@ -25,9 +25,9 @@
 
 I started with web development, got curious about cybersecurity, and eventually found myself building desktop applications and developer tools.
 
-I've completed my Cert IV in Cyber Security and will be studying a Bachelor of Information Technology, majoring in Computer Science, at QUT from 2027.
+I've completed my Cert IV in Cyber Security and will be studying a Bachelor of Information Technology, majoring in Computer Science, at QUT from 2027. Until then, I'm open to junior software development and cybersecurity roles.
 
-I like building things that are genuinely useful, feel good to use, or simply make someone's day a little better.
+I learn by shipping things, which is why most of what's below exists.
 
 ## currently building
 
@@ -49,7 +49,7 @@ I like building things that are genuinely useful, feel good to use, or simply ma
       <sub>Electron · React · TypeScript</sub>
       <br/><br/>
       <a href="https://github.com/jaineeldev/blimo_app/releases/latest">
-        <img src="https://img.shields.io/github/v/release/jaineeldev/blimo_app?style=flat-square&label=release&color=3fb950" alt="Latest release" />
+        <img src="https://img.shields.io/github/v/release/jaineeldev/blimo_app?style=flat-square&label=release&color=8B949E" alt="Latest release" />
       </a>
       <br/><br/>
       <a href="https://jaineel.dev/blimo"><b>Download</b></a>
@@ -66,9 +66,11 @@ I like building things that are genuinely useful, feel good to use, or simply ma
       <br/><br/>
       An open-source developer tool for investigating CI failures, identifying recurring errors and figuring out what changed since the last successful run.
       <br/><br/>
+      Across eight open-source projects, <b>117 of 195 failed runs</b> contained a failure that had happened before. AfterRed is built to catch those.
+      <br/><br/>
       <sub>TypeScript · GitHub API · Electron and SQLite planned</sub>
       <br/><br/>
-      <img src="https://img.shields.io/badge/status-CLI_available-58A6FF?style=flat-square" alt="CLI available; desktop application planned" />
+      <img src="https://img.shields.io/badge/status-CLI_available-8B949E?style=flat-square" alt="CLI available; desktop application planned" />
       <br/><br/>
       <a href="https://github.com/jaineeldev/afterred/tree/main/cli"><b>Try the CLI</b></a>
       ·
@@ -77,15 +79,13 @@ I like building things that are genuinely useful, feel good to use, or simply ma
   </tr>
 </table>
 
-<sub>Currently exploring failure fingerprinting with AfterRed. In an initial investigation across eight open-source projects, 117 of 195 failed runs contained recurring failures.</sub>
-
 ## other things i've built
 
 | Project | About |
 | :--- | :--- |
 | **[Velo](https://project-velo.vercel.app)** | A full-stack platform for managing freelance projects, proposals, milestones and invoices. <br/><sub>Next.js · PostgreSQL · Stripe</sub> |
 | **[Hawthorne Corner Store](https://www.hawthornecornerstore.com.au)** | A production website built for a local Brisbane business. Live since 2025. <br/><sub>React · Vite · Client work</sub> |
-| **[System Fingerprint Tool](https://github.com/jaineeldev/system-fingerprint-tool)** | Automated system and network reconnaissance built during my cybersecurity studies. <br/><sub>Python · Networking · Automation</sub> |
+| **[System Fingerprint Tool](https://github.com/jaineeldev/system-fingerprint-tool)** | Tells you what a machine is, and which of its 65,535 ports it left open. <br/><sub>Python · Networking · Automation</sub> |
 | **[jaineel.dev](https://jaineel.dev)** | My little corner of the internet. There's a secret page somewhere if you're curious enough. <br/><sub>Next.js · TypeScript · Tailwind CSS</sub> |
 
 <details>
@@ -94,10 +94,10 @@ I like building things that are genuinely useful, feel good to use, or simply ma
 
   <ul>
     <li>
-      <a href="https://jaineel.dev/work/irtx"><b>Incident Response Exercise</b></a> — Led the red team during a simulated cybersecurity incident.
+      <a href="https://jaineel.dev/work/irtx"><b>Incident Response Exercise</b></a> — Led the red team during a simulated incident. The blue team caught two of my three attacks. I'm still thinking about the third.
     </li>
     <li>
-      <a href="https://github.com/jaineeldev/c-learning"><b>Learning C</b></a> — Exploring pointers, memory management and lower-level programming.
+      <a href="https://github.com/jaineeldev/c-learning"><b>Learning C</b></a> — Me vs. pointers. Ongoing.
     </li>
     <li>
       <a href="https://github.com/jaineeldev/cybersecurity-assessments"><b>Cybersecurity Assessments</b></a> — Practical work and documentation from my cybersecurity qualification.
@@ -106,11 +106,6 @@ I like building things that are genuinely useful, feel good to use, or simply ma
 </details>
 
 ## a little more about me
-
-- Currently exploring desktop development and systems programming.
-- Interested in the intersection of software engineering, security and design.
-- Starting Computer Science at QUT in 2027.
-- Open to junior software development and cybersecurity opportunities.
 
 Outside of programming, I'm into photography, Pokémon, Elden Ring and Final Fantasy VII. There's usually a video game soundtrack playing while I'm coding.
 
