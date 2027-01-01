@@ -4,30 +4,26 @@
   <h1>hey, i'm jaineel.</h1>
 
   <p>
-    Self-taught developer from Brisbane, Australia.<br/>
+    Developer from Brisbane, Australia.<br/>
     TypeScript by day, C by night.
   </p>
 
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,electron,python,c,postgres&perline=8" height="34" alt="TypeScript, React, Next.js, Tailwind, Electron, Python, C and PostgreSQL" />
+  <p>
+    <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,electron,python,c,postgres&perline=8" height="34" alt="TypeScript, React, Next.js, Tailwind, Electron, Python, C and PostgreSQL" />
+  </p>
 
-  <br/><br/>
-
-  <a href="https://jaineel.dev">website</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/jaineel-khatri/">linkedin</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:jaineelk.dev@gmail.com">email</a>
-  &nbsp;·&nbsp;
-  <a href="https://ko-fi.com/jaineeldev">ko-fi</a>
+  <p>
+    <a href="https://jaineel.dev">website</a>
+    &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/jaineel-khatri/">linkedin</a>
+    &nbsp;·&nbsp;
+    <a href="mailto:jaineelk.dev@gmail.com">email</a>
+  </p>
 </div>
 
-<br/>
+I build desktop apps and developer tools, mostly in TypeScript. I started with web development, got curious about cybersecurity and completed a Cert IV in Cyber Security along the way.
 
-I started with web development, got curious about cybersecurity, and eventually found myself building desktop applications and developer tools.
-
-I've completed my Cert IV in Cyber Security and will be studying a Bachelor of Information Technology, majoring in Computer Science, at QUT from 2027. Until then, I'm open to junior software development and cybersecurity roles.
-
-I learn by shipping things, which is why most of what's below exists.
+I'm starting a Bachelor of Information Technology at QUT in 2027, with a planned major in Computer Science. I'm looking for part-time or casual junior software and IT work alongside my studies.
 
 ## currently building
 
@@ -44,9 +40,9 @@ I learn by shipping things, which is why most of what's below exists.
         </picture>
       </a>
       <br/><br/>
-      Give it a name and it grows a face of its own. It has 21 moods, watches movies with you, bops along to music and gets sleepy when you leave it alone. You can even send yours to a friend as a code.
+      Give it a name and it grows a face of its own. The same name always makes the same buddy. It has 21 moods, watches movies with you, bops along to music and gets sleepy when you leave it alone. You can even send yours to a friend as a code.
       <br/><br/>
-      <sub>Electron · React · TypeScript</sub>
+      <sub>Electron · React · TypeScript · Windows and macOS</sub>
       <br/><br/>
       <a href="https://github.com/jaineeldev/blimo_app/releases/latest">
         <img src="https://img.shields.io/github/v/release/jaineeldev/blimo_app?style=flat-square&label=release&color=8B949E" alt="Latest release" />
@@ -55,18 +51,23 @@ I learn by shipping things, which is why most of what's below exists.
       <a href="https://jaineel.dev/blimo"><b>Download</b></a>
       ·
       <a href="https://github.com/jaineeldev/blimo_app">Repository</a>
+      ·
+      <a href="https://ko-fi.com/jaineeldev">Ko-fi</a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/jaineeldev/afterred">AfterRed</a></h3>
-      Making sense of failed GitHub Actions runs.
+      Your CI failed. Was it your change, or the flaky test again?
       <br/><br/>
       <a href="https://github.com/jaineeldev/afterred">
-        <img src="./assets/afterred-card.png" width="100%" alt="AfterRed desktop application concept" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/afterred-report-dark.png" />
+          <img src="./assets/afterred-report-light.png" width="100%" alt="A real AfterRed report on a failed Vite run. It says: Probably not your change. This error already happened on 8 earlier commits, and went away on a re-run once." />
+        </picture>
       </a>
       <br/><br/>
-      An open-source developer tool for investigating CI failures, identifying recurring errors and figuring out what changed since the last successful run.
+      An open-source developer tool for investigating CI failures, identifying recurring errors and figuring out what changed since the last successful run. It strips out what changes between runs, like timestamps and commit hashes, then fingerprints what's left.
       <br/><br/>
-      Across eight open-source projects, <b>117 of 195 failed runs</b> contained a failure that had happened before. AfterRed is built to catch those.
+      Across eight open-source projects, <a href="https://github.com/jaineeldev/afterred#what-the-first-test-found"><b>117 of 195 failed runs</b></a> contained an error that had already happened on a different commit. AfterRed is built to catch those.
       <br/><br/>
       <sub>TypeScript · GitHub API · Electron and SQLite planned</sub>
       <br/><br/>
@@ -83,24 +84,22 @@ I learn by shipping things, which is why most of what's below exists.
 
 | Project | About |
 | :--- | :--- |
-| **[Velo](https://project-velo.vercel.app)** | A full-stack platform for managing freelance projects, proposals, milestones and invoices. <br/><sub>Next.js · PostgreSQL · Stripe</sub> |
 | **[Hawthorne Corner Store](https://www.hawthornecornerstore.com.au)** | A production website built for a local Brisbane business. Live since 2025. <br/><sub>React · Vite · Client work</sub> |
+| **[Incident Response Exercise](https://jaineel.dev/work/irtx)** | Led the red team during a simulated incident. The blue team caught two of our three attacks. I'm still thinking about the third. <br/><sub>Kali Linux · Metasploit · Incident response</sub> |
 | **[System Fingerprint Tool](https://github.com/jaineeldev/system-fingerprint-tool)** | Tells you what a machine is, and which of its 65,535 ports it left open. <br/><sub>Python · Networking · Automation</sub> |
+| **[Velo](https://project-velo.vercel.app)** | A full-stack concept platform for managing freelance projects, proposals, milestones and invoices. <br/><sub>Next.js · PostgreSQL · Stripe</sub> |
 | **[jaineel.dev](https://jaineel.dev)** | My little corner of the internet. There's a secret page somewhere if you're curious enough. <br/><sub>Next.js · TypeScript · Tailwind CSS</sub> |
 
 <details>
-  <summary>Other experiments & cybersecurity work</summary>
+  <summary>other experiments</summary>
   <br/>
 
   <ul>
     <li>
-      <a href="https://jaineel.dev/work/irtx"><b>Incident Response Exercise</b></a> — Led the red team during a simulated incident. The blue team caught two of my three attacks. I'm still thinking about the third.
-    </li>
-    <li>
       <a href="https://github.com/jaineeldev/c-learning"><b>Learning C</b></a> — Me vs. pointers. Ongoing.
     </li>
     <li>
-      <a href="https://github.com/jaineeldev/cybersecurity-assessments"><b>Cybersecurity Assessments</b></a> — Practical work and documentation from my cybersecurity qualification.
+      <a href="https://github.com/jaineeldev/cybersecurity-assessments"><b>Cybersecurity Assessments</b></a> — Selected write-ups from my cybersecurity qualification.
     </li>
   </ul>
 </details>
@@ -109,16 +108,12 @@ I learn by shipping things, which is why most of what's below exists.
 
 Outside of programming, I'm into photography, Pokémon, Elden Ring and Final Fantasy VII. There's usually a video game soundtrack playing while I'm coding.
 
-<br/>
-
 ---
 
 <div align="center">
-  <br/>
   <sub>thanks for stopping by.</sub>
   <br/><br/>
   <sub><i>“The future is always a blank page.”</i></sub>
   <br/>
   <sub>— Aerith Gainsborough 🌸</sub>
-  <br/><br/>
 </div>
